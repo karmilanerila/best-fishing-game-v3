@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonferry Ledger — a fishing day on the slow ferry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Moonferry Ledger: one canvas, keyboard + mouse, fully offline. -->
+<main id="stage">
+  <canvas id="lake" width="1280" height="720" aria-label="Moonferry Ledger fishing game"></canvas>
+  <p id="hint">Hold <b>SPACE</b> or mouse to charge a cast, release to throw. Press again when the bobber dives.
+  In a fight: <b>hold to reel while the fish rests, release while it runs</b>. <b>A/D</b> change spot,
+  <b>T</b> wait for the next hour, <b>B</b> shop, <b>J</b> journal, <b>R</b> restart the day.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

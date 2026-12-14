@@ -1,0 +1,38 @@
+/* Moonferry Ledger page shell: the game is one canvas, centred on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10182e; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #33477c 0%, rgba(51, 71, 124, 0) 62%),
+    linear-gradient(180deg, #141e3a 0%, #0c1226 100%);
+}
+#stage { width: min(1280px, 100vw); padding: 10px 10px 4px; }
+#lake {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 214, 150, 0.22);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#hint {
+  margin: 8px 4px 10px;
+  color: #c9d4f2;
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: center;
+}
+#hint b { color: #ffd98a; font-weight: 700; }
+/* Small windows: keep the canvas edge to edge, shrink the hint. */
+@media (max-width: 760px) {
+  #hint { font-size: 13px; }
+  #stage { padding: 4px; }
+}
